@@ -63,9 +63,9 @@ The assessment focuses on host discovery, TCP port scanning, service detection, 
           Kali Linux performs Nmap scans
 
 ```
-⸻
 
-04. TOOLS & TECHNOLOGIES
+
+#04. TOOLS & TECHNOLOGIES
 
 Technology	Application
 Kali Linux	Security testing environment
@@ -75,11 +75,11 @@ Windows Defender Firewall	Firewall behaviour analysis
 Linux Terminal	Executing scanning commands
 
 
-⸻
 
-05. IMPLEMENTATION & METHODOLOGY
 
-PHASE 01 — Network Configuration
+#05. IMPLEMENTATION & METHODOLOGY
+
+#PHASE 01 — Network Configuration
 
 Configured VMware virtual network adapters:
 	•	Adapter 1: Host-only networking.
@@ -87,7 +87,7 @@ Configured VMware virtual network adapters:
 
 Host-only networking enabled communication between the Kali virtual machine and Windows host, while NAT provided internet connectivity.
 
-PHASE 02 — Network Interface Verification
+#PHASE 02 — Network Interface Verification
 ```
 ip -br -4 addr
 ```
@@ -97,14 +97,14 @@ Routing information was examined using:
 ```
 ip route
 ```
-PHASE 03 — Nmap Installation Verification
+#PHASE 03 — Nmap Installation Verification
 ```
 nmap --version
 ```
 
 Verified the installed Nmap version before beginning the assessment.
 
-PHASE 04 — Host Discovery
+#PHASE 04 — Host Discovery
 
 Objective: Identify active devices within the Host-only subnet.
 ```
@@ -125,7 +125,7 @@ Scan Summary:
 	•	Active hosts detected: 3
 	•	Scan duration: 6.92 seconds
 
-PHASE 05 — Multiple Output Formats
+#PHASE 05 — Multiple Output Formats
 
 To preserve scan results in different formats:
 ```
@@ -138,12 +138,12 @@ Extension	Format	Purpose
 .gnmap	Grepable	Compact output for searching
 .xml	XML	Structured output for further analysis
 
-PHASE 06 — TCP Port Scanning
-
+#PHASE 06 — TCP Port Scanning
+```
 Target: 192.168.26.1
 
 nmap 192.168.26.1
-
+```
 Performed a scan of the default 1,000 commonly used TCP ports.
 
 For detailed port-state information:
@@ -162,13 +162,13 @@ CLOSED	65,532 ports reported	No service is listening on those ports.
 
 Verify the exact port counts against the saved full-port scan before final submission.
 
-PHASE 07 — Service & Version Detection
+#PHASE 07 — Service & Version Detection
 ```
 sudo nmap -sV -p 8000 192.168.26.1
 ```
 The -sV option attempts to identify the service and software version associated with an open port.
 
-PHASE 08 — Operating System Detection
+#PHASE 08 — Operating System Detection
 ```
 sudo nmap -O 192.168.26.1
 ```
@@ -189,7 +189,7 @@ Service Detection	Attempted using -sV
 OS Fingerprinting	Attempted using -O
 Output Formats	Nmap, Grepable and XML
 ```
-Understanding TCP Port States
+#Understanding TCP Port States
 
 OPEN
 	•	A service is listening and accepting connections.
@@ -204,7 +204,7 @@ FILTERED
 
 ⸻
 
-07. SECURITY ANALYSIS
+#07. SECURITY ANALYSIS
 
 1. Exposed Ports
 
@@ -232,7 +232,7 @@ Recommended Security Practices
 
 ⸻
 
-08. PROJECT STRUCTURE
+#08. PROJECT STRUCTURE
 ```
 OIBSIP/
 │
@@ -258,7 +258,7 @@ OIBSIP/
 ```
 ⸻
 
-09. KEY LEARNINGS
+#09. KEY LEARNINGS
 	•	Network interface and subnet identification.
 	•	Host discovery using Nmap.
 	•	TCP port scanning and port-state analysis.
@@ -270,7 +270,7 @@ OIBSIP/
 
 ⸻
 
-10. CONCLUSION
+#10. CONCLUSION
 
 This project provided practical exposure to network reconnaissance and security assessment using Nmap.
 
