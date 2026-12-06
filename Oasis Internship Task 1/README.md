@@ -62,7 +62,7 @@ The assessment focuses on host discovery, TCP port scanning, service detection, 
 
           Kali Linux performs Nmap scans
 
-
+```
 ⸻
 
 04. TOOLS & TECHNOLOGIES
@@ -88,36 +88,38 @@ Configured VMware virtual network adapters:
 Host-only networking enabled communication between the Kali virtual machine and Windows host, while NAT provided internet connectivity.
 
 PHASE 02 — Network Interface Verification
-
+```
 ip -br -4 addr
-
+```
 Used to identify IPv4 addresses assigned to the Kali network interfaces.
 
 Routing information was examined using:
-
+```
 ip route
-
+```
 PHASE 03 — Nmap Installation Verification
-
+```
 nmap --version
+```
 
 Verified the installed Nmap version before beginning the assessment.
 
 PHASE 04 — Host Discovery
 
 Objective: Identify active devices within the Host-only subnet.
-
+```
 nmap -sn 192.168.26.0/24
-
+```
 The -sn option performs host discovery without conducting a port scan.
 
 Observed Results:
 
 IP Address	Status	MAC Vendor / Identification
+```
 192.168.26.1	UP	VMware
 192.168.26.254	UP	VMware
 192.168.26.129	UP	Not displayed
-
+```
 Scan Summary:
 	•	Total IP addresses scanned: 256
 	•	Active hosts detected: 3
@@ -126,9 +128,9 @@ Scan Summary:
 PHASE 05 — Multiple Output Formats
 
 To preserve scan results in different formats:
-
+```
 nmap -sn 192.168.26.0/24 -oA hostonly_discovery
-
+```
 Nmap generated three output files:
 
 Extension	Format	Purpose
@@ -145,13 +147,13 @@ nmap 192.168.26.1
 Performed a scan of the default 1,000 commonly used TCP ports.
 
 For detailed port-state information:
-
+```
 nmap -p 1-1000 --reason 192.168.26.1
-
+```
 To examine all TCP ports:
-
+```
 nmap -p- 192.168.26.1
-
+```
 Observed Findings:
 
 Port State	Observed Result	Meaning
@@ -161,15 +163,15 @@ CLOSED	65,532 ports reported	No service is listening on those ports.
 Verify the exact port counts against the saved full-port scan before final submission.
 
 PHASE 07 — Service & Version Detection
-
+```
 sudo nmap -sV -p 8000 192.168.26.1
-
+```
 The -sV option attempts to identify the service and software version associated with an open port.
 
 PHASE 08 — Operating System Detection
-
+```
 sudo nmap -O 192.168.26.1
-
+```
 The -O option performs operating system fingerprinting by analysing network responses.
 
 OS detection may be affected by firewall filtering and the availability of open and closed ports.
@@ -177,7 +179,7 @@ OS detection may be affected by firewall filtering and the availability of open 
 ⸻
 
 06. TECHNICAL FINDINGS
-
+```
 Finding	Observation
 Host Discovery	3 active hosts identified
 Network Scope	192.168.26.0/24
@@ -186,7 +188,7 @@ Closed Ports	65,532 reported; verify against full scan
 Service Detection	Attempted using -sV
 OS Fingerprinting	Attempted using -O
 Output Formats	Nmap, Grepable and XML
-
+```
 Understanding TCP Port States
 
 OPEN
@@ -231,7 +233,7 @@ Recommended Security Practices
 ⸻
 
 08. PROJECT STRUCTURE
-
+```
 OIBSIP/
 │
 ├── README.md
@@ -253,7 +255,7 @@ OIBSIP/
         ├── service_detection.png
         └── os_detection.png
 
-
+```
 ⸻
 
 09. KEY LEARNINGS
@@ -286,7 +288,7 @@ This project is intended exclusively for educational and cybersecurity learning 
 
 ⸻
 
-
+```
 <p align="center">
   <b>OASIS INFOBYTE | CYBERSECURITY INTERNSHIP</b>
   <br>
