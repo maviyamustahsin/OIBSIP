@@ -288,10 +288,9 @@ This project is intended exclusively for educational and cybersecurity learning 
 
 ⸻
 
-```
+
 <p align="center">
   <b>OASIS INFOBYTE | CYBERSECURITY INTERNSHIP</b>
   <br>
   <i>Explore. Analyse. Secure.</i>
 </p>
-``
