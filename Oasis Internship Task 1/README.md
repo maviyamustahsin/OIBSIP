@@ -189,7 +189,7 @@ Service Detection	Attempted using -sV
 OS Fingerprinting	Attempted using -O
 Output Formats	Nmap, Grepable and XML
 ```
-##Understanding TCP Port States
+## Understanding TCP Port States
 
 OPEN
 	•	A service is listening and accepting connections.
