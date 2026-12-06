@@ -38,7 +38,7 @@ The assessment focuses on host discovery, TCP port scanning, service detection, 
 | Guest Operating System | Kali Linux |
 | Virtualization Platform | VMware Workstation |
 | Network Configuration | Host-only + NAT |
-| Network Scanning Tool | Nmap 7.98 |
+| Network Scanning Tool | Nmap 7.99 |
 | Target Network | `192.168.26.0/24` |
 | Primary Scan Target | `192.168.26.1` |
 | Lab Type | Isolated Virtual Network |
